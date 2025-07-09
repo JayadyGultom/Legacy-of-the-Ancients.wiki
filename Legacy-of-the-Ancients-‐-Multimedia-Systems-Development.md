@@ -1,8 +1,4 @@
-# 🧙 Legacy of the Ancients – Dokumentasi Lengkap
-
----
-
-## 1. 📖 Ringkasan Umum
+## 1.  Ringkasan Umum
 
 **Legacy of the Ancients** adalah game RPG 2D yang dibangun menggunakan **RPG Maker MZ**. Game ini menampilkan dunia fantasi penuh bahaya, teka-teki, dan pertempuran, di mana pemain mengambil peran sebagai **Kaelen**, seorang pemuda miskin yang berjuang merebut kembali **warisan leluhurnya** dari monster yang menguasai reruntuhan kuno.
 
@@ -15,9 +11,9 @@ Game ini menggabungkan:
 
 ---
 
-## 2. 🌍 Cerita dan Dunia Game
+## 2.  Cerita dan Dunia Game
 
-### ✨ Latar Cerita
+###  Latar Cerita
 
 Kerajaan **Valderia** pernah menjadi pusat kejayaan dunia, sampai kekuatan kuno dilepaskan dan mengubah sebagian besar wilayah menjadi tanah terkutuk penuh monster. Reruntuhan kerajaan kini dikuasai oleh **Draezen**, raja kegelapan.
 
@@ -30,9 +26,9 @@ Kaelen harus mengumpulkan **tiga segel kuno** untuk membuka gerbang ke **Istana 
 
 ---
 
-## 3. 🎯 Quest dan Subquest
+## 3.  Quest dan Subquest
 
-### 🧭 Struktur Umum Quest
+###  Struktur Umum Quest
 
 | No | Lokasi                         | Nama Quest        | Tujuan                                                 |
 | -- | ------------------------------ | ----------------- | ------------------------------------------------------ |
@@ -42,7 +38,7 @@ Kaelen harus mengumpulkan **tiga segel kuno** untuk membuka gerbang ke **Istana 
 | 4  | Lembah Kabut Sunyi             | Segel Kabut       | Navigasi kabut, kalahkan **Vorgram** yang tak terlihat |
 | 5  | Puncak Amarah – Istana Monster | Pertarungan Akhir | Hadapi **Dragon** & kalahkan **Draezen**               |
 
-### 💡 Subquest Tersembunyi
+###  Subquest Tersembunyi
 
 Beberapa subquest dapat diaktifkan melalui:
 
@@ -52,23 +48,23 @@ Beberapa subquest dapat diaktifkan melalui:
 
 ---
 
-## 4. 👥 Karakter dan Aktor
+## 4.  Karakter dan Aktor
 
-### 🧍‍♂️ Kaelen (Pemeran Utama)
+###  Kaelen (Pemeran Utama)
 ![image](https://github.com/user-attachments/assets/f5f7cd27-4de4-4e73-9fad-68267c78e094)
 
 * **Class**: Swordsman → Knight → Hero
 * **Deskripsi**: Pemuda biasa yang mengalami transformasi emosional dan kekuatan sepanjang perjalanan.
 * **Perkembangan**: Mulai dari tidak percaya diri, hingga menjadi pahlawan Valderia.
 
-### 🌟 Elara (Cahaya yang Terlupakan)
+###  Elara (Cahaya yang Terlupakan)
 ![image](https://github.com/user-attachments/assets/1bc8e37a-9bd1-4b5e-b3b9-f2c4a9536d31)
 
 * **Class**: Sorcerer
 * **Deskripsi**: Penjaga cahaya yang kehilangan memori, lambat laun mengingat perannya sebagai penyegel Draezen.
 * **Skill Khusus**: Magic elemental seperti **Spin Crash** dan **Light Beam**.
 
-### 🗡 Regasena (Bayangan Lama)
+###  Regasena (Bayangan Lama)
 ![image](https://github.com/user-attachments/assets/fe7f8ac5-3108-4971-a2da-d2299608b7fb)
 
 * **Class**: Knight
@@ -77,7 +73,7 @@ Beberapa subquest dapat diaktifkan melalui:
 
 ---
 
-## 5. 🏹 Class dan Role
+## 5.  Class dan Role
 
 | Class         | Ciri Khas                                                       |
 | ------------- | --------------------------------------------------------------- |
@@ -87,7 +83,7 @@ Beberapa subquest dapat diaktifkan melalui:
 
 ---
 
-## 6. ⚔️ Skill
+## 6.  Skill
 
 | Nama Skill        | Deskripsi                                           |
 | ----------------- | --------------------------------------------------- |
@@ -101,7 +97,7 @@ Beberapa subquest dapat diaktifkan melalui:
 
 ---
 
-## 7. 🎒 Item
+## 7.  Item
 
 | Item              | Fungsi                                                 |
 | ----------------- | ------------------------------------------------------ |
@@ -115,9 +111,9 @@ Beberapa subquest dapat diaktifkan melalui:
 
 ---
 
-## 8. 🗡 Senjata dan Armor
+## 8.  Senjata dan Armor
 
-### 🔪 Senjata
+###  Senjata
 
 * **Short Sword** – default
 * **Greatsword** – untuk Knight
@@ -125,7 +121,7 @@ Beberapa subquest dapat diaktifkan melalui:
 * **Staff** – untuk Sorcerer
 * **Dagger** – cepat tapi lemah
 
-### 🛡 Armor
+###  Armor
 
 * **Leather Armor**
 * **Chainmail**
@@ -134,7 +130,7 @@ Beberapa subquest dapat diaktifkan melalui:
 
 ---
 
-## 9. 👹 Enemies dan Troops
+## 9.  Enemies dan Troops
 
 ### Musuh Individu
 
@@ -153,7 +149,7 @@ Beberapa subquest dapat diaktifkan melalui:
 
 ---
 
-## 10. 🔄 Status (States)
+## 10.  Status (States)
 
 | Status            | Efek                                           |
 | ----------------- | ---------------------------------------------- |
@@ -165,7 +161,7 @@ Beberapa subquest dapat diaktifkan melalui:
 
 ---
 
-## 11. ✨ Animasi
+## 11.  Animasi
 
 Jenis animasi dalam game:
 
@@ -176,9 +172,9 @@ Jenis animasi dalam game:
 
 ---
 
-## 12. 🗺 Map dan Dunia
+## 12.  Map dan Dunia
 
-### 📍 Map Utama
+###  Map Utama
 
 | Nama Map           | Fungsi                                              |
 | ------------------ | --------------------------------------------------- |
@@ -190,7 +186,7 @@ Jenis animasi dalam game:
 
 ---
 
-## 13. ⚙️ Event & Mekanisme
+## 13.  Event & Mekanisme
 
 * **Trigger Quest**: Dialog dengan NPC → memicu subquest.
 * **Cutscene**: Gerakan otomatis karakter dan dialog cerita.
@@ -200,18 +196,18 @@ Jenis animasi dalam game:
 
 ---
 
-## 14. 🔗 Link Download & Cara Main
+## 14.  Link Download & Cara Main
 
-### 📦 Link Game
+###  Link Game
 
 📥 [Download Legacy of the Ancients](https://drive.google.com/file/d/1wlofpIG74H9ljrV_bPOgzZuhczLRprJL/view?usp=drive_link)
 
-### 🎮 Cara Memainkan Game
+###  Cara Memainkan Game
 
-#### ✅ Dengan RPG Maker MZ (Trial)
+####  Dengan RPG Maker MZ (Trial)
 
 1. Download trial RPG Maker MZ:
-   🔗 [rpgmakerweb.com/free-trials](https://www.rpgmakerweb.com/free-trials)
+    [rpgmakerweb.com/free-trials](https://www.rpgmakerweb.com/free-trials)
 
 2. Install di komputer kamu.
 
@@ -221,7 +217,7 @@ Jenis animasi dalam game:
 
 5. Klik tombol **▶️ Playtest** untuk memainkan.
 
-#### ✅ Jika Sudah Dalam Format Deploy (.exe)
+####  Jika Sudah Dalam Format Deploy (.exe)
 
 1. Ekstrak `.zip`.
 
